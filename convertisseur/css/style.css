@@ -1,0 +1,108 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f0f4f8;
+  color: #1a202c;
+}
+
+header,
+footer {
+  background: #2b6cb0;
+  color: #ffffff;
+  text-align: center;
+  padding: 1rem;
+}
+
+main {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.carte {
+  background: #ffffff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.champ {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  margin-bottom: 1rem;
+  flex: 1;
+}
+
+label {
+  font-weight: bold;
+}
+
+input,
+select {
+  padding: 0.7rem;
+  font-size: 1rem;
+  border: 1px solid #a0aec0;
+  border-radius: 8px;
+}
+
+input:focus,
+select:focus {
+  outline: 2px solid #2b6cb0;
+}
+
+.unites {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.8rem;
+}
+
+#btn-inverser {
+  font-size: 1.3rem;
+  padding: 0.6rem 1rem;
+  margin-bottom: 1rem;
+  border: none;
+  border-radius: 8px;
+  background: #2b6cb0;
+  color: #ffffff;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.2s;
+}
+
+#btn-inverser:hover {
+  background: #2c5282;
+  transform: rotate(180deg);
+}
+
+.erreur {
+  color: #c53030;
+  font-weight: bold;
+  min-height: 1.5rem;
+  margin: 0;
+}
+
+.resultat {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #2f855a;
+  text-align: center;
+  min-height: 2rem;
+  margin: 0.5rem 0 0;
+}
+
+/* Sur mobile : les unités s'empilent */
+@media (max-width: 480px) {
+  .unites {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+  }
+
+  #btn-inverser {
+    margin: 0 0 1rem;
+  }
+}

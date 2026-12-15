@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Convertisseur d'unités</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Convertisseur d'unités</h1>
+    <p>Longueur, masse et température</p>
+  </header>
+
+  <main>
+    <section class="carte">
+      <form id="formulaire" novalidate>
+        <div class="champ">
+          <label for="categorie">Catégorie</label>
+          <select id="categorie"></select>
+        </div>
+
+        <div class="champ">
+          <label for="valeur">Valeur à convertir</label>
+          <input type="text" id="valeur" inputmode="decimal" placeholder="Ex : 12,5" autocomplete="off">
+        </div>
+
+        <div class="unites">
+          <div class="champ">
+            <label for="depart">De</label>
+            <select id="depart"></select>
+          </div>
+
+          <button type="button" id="btn-inverser" aria-label="Inverser les deux unités">⇄</button>
+
+          <div class="champ">
+            <label for="arrivee">Vers</label>
+            <select id="arrivee"></select>
+          </div>
+        </div>
+      </form>
+
+      <p id="erreur" class="erreur" role="alert"></p>
+      <p id="resultat" class="resultat" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>TP Programmation Web – ESEN</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
