@@ -1,0 +1,80 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f0f4f8;
+  color: #1a202c;
+  text-align: center;
+}
+
+header,
+footer {
+  background: #2b6cb0;
+  color: #ffffff;
+  padding: 1rem;
+}
+
+main {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.scores {
+  display: flex;
+  justify-content: space-around;
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+}
+
+.choix {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+button {
+  font-size: 1.1rem;
+  padding: 0.8rem 1.4rem;
+  border: none;
+  border-radius: 8px;
+  background: #2b6cb0;
+  color: #ffffff;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.2s;
+}
+
+button:hover {
+  background: #2c5282;
+  transform: scale(1.05);
+}
+
+#btn-reset {
+  background: #718096;
+  margin-top: 1rem;
+}
+
+.resultat {
+  min-height: 5rem;
+}
+
+#message {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.gagne { color: #2f855a; }
+.perdu { color: #c53030; }
+.egalite { color: #b7791f; }
+
+@media (max-width: 480px) {
+  .btn-choix {
+    width: 100%;
+  }
+}

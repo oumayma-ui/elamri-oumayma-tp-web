@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pierre – Feuille – Ciseaux</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Pierre – Feuille – Ciseaux</h1>
+    <p>Choisis ton coup et affronte l'ordinateur !</p>
+  </header>
+
+  <main>
+    <section class="scores" aria-label="Scores">
+      <p>Toi : <span id="score-joueur">0</span></p>
+      <p>Ordinateur : <span id="score-ordi">0</span></p>
+    </section>
+
+    <section class="choix" aria-label="Choix du joueur">
+      <button class="btn-choix" data-choix="pierre">🪨 Pierre</button>
+      <button class="btn-choix" data-choix="feuille">📄 Feuille</button>
+      <button class="btn-choix" data-choix="ciseaux">✂️ Ciseaux</button>
+    </section>
+
+    <section class="resultat" aria-live="polite">
+      <p id="message">À toi de jouer !</p>
+      <p id="detail"></p>
+    </section>
+
+    <button id="btn-reset">Réinitialiser</button>
+  </main>
+
+  <footer>
+    <p>TP Programmation Web – ESEN</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
