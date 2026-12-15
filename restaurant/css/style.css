@@ -1,0 +1,303 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 4.5rem;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #2d2a26;
+  background: #fffaf3;
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* ---------- En-tête et navigation ---------- */
+.entete {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8rem 1.5rem;
+  background: #8b2e16;
+  color: #ffffff;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.navigation ul {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navigation a {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 0.3rem 0;
+  border-bottom: 2px solid transparent;
+  transition: border-color 0.2s;
+}
+
+.navigation a:hover {
+  border-color: #f4c95d;
+}
+
+/* Le bouton hamburger est caché sur grand écran */
+.btn-menu {
+  display: none;
+  font-size: 1.8rem;
+  background: none;
+  border: none;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+/* ---------- Section d'accueil ---------- */
+.hero {
+  text-align: center;
+  padding: 6rem 1.5rem;
+  color: #ffffff;
+  background: linear-gradient(rgba(60, 20, 10, 0.75), rgba(60, 20, 10, 0.75)), #8b2e16;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin: 0 0 1rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin: 0 0 2rem;
+}
+
+.bouton {
+  display: inline-block;
+  padding: 0.8rem 1.6rem;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #2d2a26;
+  background: #f4c95d;
+  border: none;
+  border-radius: 8px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.bouton:hover {
+  background: #e8b73a;
+  transform: translateY(-2px);
+}
+
+/* ---------- Sections ---------- */
+.section {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+}
+
+.section h2 {
+  text-align: center;
+  color: #8b2e16;
+  font-size: 2rem;
+  margin-top: 0;
+}
+
+.section-claire {
+  max-width: none;
+  background: #f6e9d6;
+}
+
+.section-claire p {
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* ---------- Carte des plats (Grid) ---------- */
+.plats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.plat {
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.plat:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.plat img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  background: #e8dccb;
+  transition: transform 0.3s;
+}
+
+.plat:hover img {
+  transform: scale(1.05);
+}
+
+.plat {
+  overflow: hidden;
+}
+
+.plat-texte {
+  padding: 1rem;
+}
+
+.plat-texte h3 {
+  margin: 0 0 0.4rem;
+  color: #8b2e16;
+}
+
+.plat-texte p {
+  margin: 0 0 0.5rem;
+}
+
+.prix {
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: #2f6b3a;
+}
+
+/* ---------- Formulaire de réservation ---------- */
+.formulaire {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 1.5rem;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.champ {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 0.5rem;
+}
+
+.champ label {
+  font-weight: bold;
+  margin-bottom: 0.3rem;
+}
+
+.champ input {
+  padding: 0.7rem;
+  font-size: 1rem;
+  border: 1px solid #a89f91;
+  border-radius: 8px;
+}
+
+.champ input:focus {
+  outline: 2px solid #8b2e16;
+}
+
+.erreur {
+  color: #b3261e;
+  font-weight: bold;
+  font-size: 0.9rem;
+  min-height: 1.4rem;
+  margin: 0.2rem 0 0;
+}
+
+.succes {
+  color: #2f6b3a;
+  font-weight: bold;
+  margin: 1rem 0 0;
+}
+
+/* ---------- Pied de page ---------- */
+.pied {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 1.5rem;
+  padding: 2rem 1.5rem 1rem;
+  background: #3c1a10;
+  color: #ffffff;
+}
+
+.pied h2 {
+  font-size: 1.2rem;
+  color: #f4c95d;
+  margin: 0 0 0.5rem;
+}
+
+.pied p {
+  margin: 0.2rem 0;
+}
+
+.copyright {
+  width: 100%;
+  text-align: center;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+/* ---------- Tablette ---------- */
+@media (max-width: 900px) {
+  .plats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ---------- Mobile : menu hamburger ---------- */
+@media (max-width: 700px) {
+  .btn-menu {
+    display: block;
+  }
+
+  .navigation {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: #8b2e16;
+    padding: 0.5rem 1.5rem 1rem;
+  }
+
+  .navigation.ouvert {
+    display: block;
+  }
+
+  .navigation ul {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+
+  .plats {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+}
