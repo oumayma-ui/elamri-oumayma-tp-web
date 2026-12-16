@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Oumayma El Amri – CV / Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="entete">
+    <a href="#accueil" class="logo">Oumayma El Amri</a>
+
+    <nav class="navigation" aria-label="Navigation principale">
+      <ul>
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#formation">Formation</a></li>
+        <li><a href="#experiences">Expériences</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <button type="button" id="btn-theme" class="btn-theme" aria-label="Activer le mode sombre">🌙</button>
+  </header>
+
+  <main>
+    <section id="accueil" class="presentation">
+      <img src="images/photo.jpeg" alt="Portrait d'Oumayma El Amri" class="photo">
+      <div class="presentation-texte">
+        <h1>Oumayma El Amri</h1>
+        <p class="sous-titre">Étudiante à l'ESEN – La Manouba</p>
+        <p>
+          Passionnée par le numérique, je développe mes compétences en
+          programmation web et je cherche un stage pour mettre en pratique
+          ce que j'apprends.
+        </p>
+      </div>
+    </section>
+
+    <section id="formation" class="section">
+      <h2>Formation</h2>
+      <article class="element">
+        <h3>Licence – École Supérieure de l'Économie Numérique (ESEN)</h3>
+        <p class="date">2025 – aujourd'hui</p>
+        <p>Formation en économie numérique et développement web.</p>
+      </article>
+      <article class="element">
+        <h3>Baccalauréat</h3>
+        <p class="date">2025</p>
+        <p>Lycée ... , Tunisie.</p>
+      </article>
+    </section>
+
+    <section id="experiences" class="section section-claire">
+      <h2>Expériences et stages</h2>
+      <article class="element">
+        <h3>Stage d'observation</h3>
+        <p class="date">Été 2026</p>
+        <p>Découverte du travail en entreprise et des outils numériques.</p>
+      </article>
+    </section>
+
+    <section id="competences" class="section">
+      <h2>Compétences</h2>
+      <ul class="competences">
+        <li>
+          <span>HTML / CSS</span>
+          <div class="barre"><div class="niveau" data-niveau="80"></div></div>
+        </li>
+        <li>
+          <span>JavaScript</span>
+          <div class="barre"><div class="niveau" data-niveau="60"></div></div>
+        </li>
+        <li>
+          <span>Git / GitHub</span>
+          <div class="barre"><div class="niveau" data-niveau="50"></div></div>
+        </li>
+        <li>
+          <span>Français / Anglais</span>
+          <div class="barre"><div class="niveau" data-niveau="75"></div></div>
+        </li>
+      </ul>
+    </section>
+
+    <section id="projets" class="section section-claire">
+      <h2>Projets</h2>
+      <div class="projets">
+        <article class="projet">
+          <h3>Pierre – Feuille – Ciseaux</h3>
+          <p>Jeu contre l'ordinateur avec scores.</p>
+          <a href="../pierre-feuille-ciseaux/">Voir le projet</a>
+        </article>
+        <article class="projet">
+          <h3>Convertisseur d'unités</h3>
+          <p>Longueur, masse et température.</p>
+          <a href="../convertisseur/">Voir le projet</a>
+        </article>
+        <article class="projet">
+          <h3>To-Do List</h3>
+          <p>Gestion de tâches sauvegardée dans le navigateur.</p>
+          <a href="../todo-list/">Voir le projet</a>
+        </article>
+        <article class="projet">
+          <h3>Restaurant Dar Yasmine</h3>
+          <p>Site vitrine avec menu et réservation.</p>
+          <a href="../restaurant/">Voir le projet</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <form id="formulaire-contact" class="formulaire" novalidate>
+        <div class="champ">
+          <label for="nom">Nom</label>
+          <input type="text" id="nom" autocomplete="name">
+          <p class="erreur" id="erreur-nom" role="alert"></p>
+        </div>
+
+        <div class="champ">
+          <label for="email">Email</label>
+          <input type="email" id="email" autocomplete="email">
+          <p class="erreur" id="erreur-email" role="alert"></p>
+        </div>
+
+        <div class="champ">
+          <label for="message">Message</label>
+          <textarea id="message" rows="5"></textarea>
+          <p class="erreur" id="erreur-message" role="alert"></p>
+        </div>
+
+        <button type="submit" class="bouton">Envoyer</button>
+        <p id="message-succes" class="succes" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <p>TP Programmation Web – ESEN</p>
+  </footer>
+
+  <button type="button" id="btn-haut" class="btn-haut" aria-label="Retour en haut de la page">↑</button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

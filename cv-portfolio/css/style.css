@@ -1,0 +1,384 @@
+/* ---------- Couleurs (mode clair par défaut) ---------- */
+:root {
+  --fond: #f7f9fc;
+  --fond-section: #e9eff7;
+  --carte: #ffffff;
+  --texte: #1a202c;
+  --texte-doux: #4a5568;
+  --principal: #2b6cb0;
+  --principal-fonce: #2c5282;
+  --bordure: #cbd5e0;
+  --erreur: #c53030;
+  --succes: #2f855a;
+}
+
+/* Mode sombre : on change juste les variables */
+body.sombre {
+  --fond: #11161d;
+  --fond-section: #19212b;
+  --carte: #202a36;
+  --texte: #edf2f7;
+  --texte-doux: #a0aec0;
+  --principal: #63b3ed;
+  --principal-fonce: #90cdf4;
+  --bordure: #3a4656;
+  --erreur: #fc8181;
+  --succes: #68d391;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 4.5rem;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: var(--texte);
+  background: var(--fond);
+  transition: background 0.3s, color 0.3s;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* ---------- En-tête et navigation ---------- */
+.entete {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem 1rem;
+  padding: 0.8rem 1.5rem;
+  background: var(--principal);
+  color: #ffffff;
+}
+
+body.sombre .entete {
+  background: #1a365d;
+}
+
+.logo {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.navigation ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navigation a {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 0.2rem 0;
+  border-bottom: 2px solid transparent;
+  transition: border-color 0.2s;
+}
+
+.navigation a:hover {
+  border-color: #ffffff;
+}
+
+.btn-theme {
+  font-size: 1.2rem;
+  padding: 0.3rem 0.7rem;
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  border-radius: 8px;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.btn-theme:hover {
+  background: rgba(255, 255, 255, 0.35);
+}
+
+/* ---------- Présentation ---------- */
+.presentation {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+}
+
+.photo {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid var(--principal);
+  background: var(--fond-section);
+}
+
+.presentation-texte h1 {
+  margin: 0 0 0.3rem;
+  font-size: 2.2rem;
+}
+
+.sous-titre {
+  margin: 0 0 1rem;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: var(--principal);
+}
+
+/* ---------- Sections ---------- */
+.section {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+}
+
+.section h2 {
+  margin-top: 0;
+  font-size: 1.8rem;
+  color: var(--principal);
+  border-bottom: 3px solid var(--principal);
+  display: inline-block;
+  padding-bottom: 0.2rem;
+}
+
+.section-claire {
+  max-width: none;
+  background: var(--fond-section);
+}
+
+.section-claire > * {
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.element {
+  background: var(--carte);
+  padding: 1rem 1.2rem;
+  margin: 1rem 0;
+  border-left: 4px solid var(--principal);
+  border-radius: 8px;
+}
+
+.element h3 {
+  margin: 0 0 0.2rem;
+}
+
+.element p {
+  margin: 0.2rem 0;
+}
+
+.date {
+  color: var(--texte-doux);
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+
+/* ---------- Compétences ---------- */
+.competences {
+  list-style: none;
+  margin: 1rem 0 0;
+  padding: 0;
+}
+
+.competences li {
+  margin-bottom: 1rem;
+}
+
+.competences span {
+  font-weight: bold;
+}
+
+.barre {
+  height: 14px;
+  margin-top: 0.3rem;
+  background: var(--fond-section);
+  border: 1px solid var(--bordure);
+  border-radius: 7px;
+  overflow: hidden;
+}
+
+.niveau {
+  width: 0;
+  height: 100%;
+  background: var(--principal);
+  border-radius: 7px;
+  transition: width 1.2s ease;
+}
+
+/* ---------- Projets (Grid) ---------- */
+.projets {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.2rem;
+  margin-top: 1rem;
+}
+
+.projet {
+  background: var(--carte);
+  padding: 1.2rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s;
+}
+
+.projet:hover {
+  transform: translateY(-5px);
+}
+
+.projet h3 {
+  margin: 0 0 0.4rem;
+  color: var(--principal);
+}
+
+.projet p {
+  margin: 0 0 0.8rem;
+}
+
+.projet a {
+  color: var(--principal);
+  font-weight: bold;
+}
+
+/* ---------- Formulaire de contact ---------- */
+.formulaire {
+  max-width: 500px;
+  margin-top: 1.5rem;
+  padding: 1.5rem;
+  background: var(--carte);
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.champ {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 0.5rem;
+}
+
+.champ label {
+  font-weight: bold;
+  margin-bottom: 0.3rem;
+}
+
+.champ input,
+.champ textarea {
+  padding: 0.7rem;
+  font-size: 1rem;
+  font-family: inherit;
+  color: var(--texte);
+  background: var(--fond);
+  border: 1px solid var(--bordure);
+  border-radius: 8px;
+}
+
+.champ input:focus,
+.champ textarea:focus {
+  outline: 2px solid var(--principal);
+}
+
+.erreur {
+  min-height: 1.4rem;
+  margin: 0.2rem 0 0;
+  font-size: 0.9rem;
+  font-weight: bold;
+  color: var(--erreur);
+}
+
+.succes {
+  margin: 1rem 0 0;
+  font-weight: bold;
+  color: var(--succes);
+}
+
+.bouton {
+  padding: 0.8rem 1.6rem;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #ffffff;
+  background: var(--principal);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+body:not(.sombre) .bouton:hover {
+  background: var(--principal-fonce);
+}
+
+body.sombre .bouton {
+  color: #11161d;
+}
+
+/* ---------- Pied de page ---------- */
+.pied {
+  padding: 1.5rem;
+  text-align: center;
+  background: var(--fond-section);
+  color: var(--texte-doux);
+}
+
+.pied p {
+  margin: 0;
+}
+
+/* ---------- Bouton retour en haut ---------- */
+.btn-haut {
+  position: fixed;
+  right: 1.2rem;
+  bottom: 1.2rem;
+  width: 3rem;
+  height: 3rem;
+  font-size: 1.4rem;
+  color: #ffffff;
+  background: var(--principal);
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s, visibility 0.3s;
+}
+
+body.sombre .btn-haut {
+  color: #11161d;
+}
+
+.btn-haut.visible {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 700px) {
+  .presentation {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .projets {
+    grid-template-columns: 1fr;
+  }
+
+  .entete {
+    justify-content: center;
+  }
+}
